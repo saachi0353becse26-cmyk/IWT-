@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Basics Assignment</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 2. Internal CSS -->
+  <style>
+    /* ID Selector */
+    #subtitle {
+      color: grey;
+      font-size: 16px;
+      font-style: italic;
+    }
+
+    /* Class Selector: highlight text */
+    .highlight {
+      color: darkred;
+      font-weight: bold;
+    }
+
+    /* Class Selector: callout note */
+    .info-note {
+      background-color:white;
+      padding: 10px;
+      border-left: 4px solid blue;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Page Header -->
+  <h1>Introduction to Web Styling</h1>
+  <p id="subtitle">A beginner-friendly demonstration of HTML and CSS</p>
+
+  <!-- Section 1: Overview -->
+  <h2>1. What is CSS?</h2>
+  <p>
+    CSS stands for <span class="highlight">Cascading Style Sheets</span>. It is the language used to style and layout HTML documents. While HTML provides the skeleton and text of a webpage, CSS is responsible for colors, fonts, spacing, and visual appearance.
+  </p>
+
+  <!-- Section 2: Methods -->
+  <h2>2. Three Ways to Add CSS</h2>
+  <p>There are three standard methods to style a web document:</p>
+  <ul>
+    <li><strong>External CSS:</strong> Rules are stored in a separate file (like <code>style.css</code>) and linked in the head. This is the cleanest and most common way to style large websites.</li>
+    <li><strong>Internal CSS:</strong> Rules are written inside a <code>&lt;style&gt;</code> tag within the <code>&lt;head&gt;</code> section of the single HTML page.</li>
+    <li><strong>Inline CSS:</strong> Styles are written directly inside an individual HTML tag using the <code>style</code> attribute.</li>
+  </ul>
+
+ 
+  <h2>3. Why Separation Matters</h2>
+  <div class="info-note">
+    <p>
+      Keeping styles in an external stylesheet makes it easy to change the appearance of an entire website just by editing one single file.
+    </p>
+  </div>
+
+
+  <h2>4. Inline Styling Example</h2>
+  <p style="color: darkgreen; font-weight: bold; font-size: 16px;">
+    This line is styled directly using inline CSS to make it stand out in bold green text.
+  </p>
+
+ 
+  <h2>5. Hands-on Practice Exercises</h2>
+  <p>
+    The best way to understand CSS concepts is to experiment directly in your code. Try completing these three small exercises:
+  </p>
+  <ul>
+    <li><strong>Experiment with Colors:</strong> Open <code>style.css</code> and change the <code>h1</code> color from <code>navy</code> to <code>darkslateblue</code> or a hex color like <code>#2c3e50</code>.</li>
+    <li><strong>Create Your Own Class:</strong> Add a new class named <code>.warning</code> in the internal <code>&lt;style&gt;</code> tag with an orange text color, and apply it to a new paragraph.</li>
+    <li><strong>Modify Font Sizes:</strong> Change the <code>font-size</code> of the paragraphs from <code>15px</code> to <code>17px</code> to see how typography affects overall readability.</li>
+  </ul>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+
+
+
+
+
+
+
+
