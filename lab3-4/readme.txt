@@ -9,7 +9,6 @@ Concepts Used:
 3. Navigation bar
 4. Section and Article
 5. Aside element
-
 File Name: department.html
 
 Description: This practical demonstrates the creation of a department webpage using semantic HTML5 elements to organize webpage content in a structured manner.
