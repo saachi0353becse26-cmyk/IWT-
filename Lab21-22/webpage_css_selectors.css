@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+    <link rel="stylesheet" href="style1.css">
+<style>
+        h2 {
+            color: darkblue;
+        }
+        .info {
+            background-color: lightyellow;
+        }
+        #name {
+            color: green;
+            font-size: 25px;
+        }
+        input[type="text"] {
+            background-color: lightblue;
+        }
+        h2, p {
+            font-family: Arial;
+        }
+        p {
+            color: black;
+        }
+
+        .highlight {
+            color: red;
+        }
+ #special {
+            color: blue;
+        }
+</style>
+</head>
+<body>
+<div class="profile">
+
+        <h1>My Student Profile</h1>
+
+        <h2>Personal Information</h2>
+
+        <p id="name">Name: Dolly Garg</p>
+
+        <p class="info">
+            University: Chitkara University
+        </p>
+
+        <p class="info">
+            I am a beginner in HTML and CSS.
+        </p>
+
+        <h2>My Skills</h2>
+
+        <p>HTML</p>
+        <p>CSS</p>
+        <p>Programming</p>
+
+        <h2>Specificity Example</h2>
+ <p class="highlight" id="special">
+            CSS Specificity Demonstration
+        </p>
+<h2>Student Details</h2>
+<form>
+            Name:
+            <input type="text" placeholder="Enter your name">
+<br><br>
+
+            Course:
+            <input type="text" placeholder="Enter your course">
+        </form>
+
+        <h2>My Hobbies</h2>
+
+        <p>Learning new things and exploring technology.</p>
+
+    </div>
+
+    <footer>
+        <p>Created by Dolly Garg</p>
+        <p>Chitkara University</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

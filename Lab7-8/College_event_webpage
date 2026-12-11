@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event</title>
+    <style>
+        .img
+        {float:right;}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1 align="center">Chitkara University</h1>
+    <h2 align="center">DJ NIGHT</h2>
+</header>
+<section>
+    <h2>About Event</h2>
+    <p>Chitkara University’s DJ Night is a vibrant celebration that fills the campus with energy, music, and dance. Renowned DJs light up the stage with electrifying beats, creating an unforgettable atmosphere for students to unwind and connect. It’s a perfect blend of rhythm, lights, and youthful spirit — a night where memories are made and stress fades away.</p>
+</section>
+
+<section>
+    <h2 align="right">Event Image</h2>
+    <img class="img" src="C:\Users\dolly\Downloads\Christmas-Music-Fiesta.jpg" alt="College Event"
+         width="600" length="800">
+</section>
+<section>
+    <h2>Event Audio</h2>
+    <audio controls>
+        <source src="C:\Users\dolly\Downloads\Chitkara University Freshers’ 2025 Sunburn DJ Night & Student Celebrations - Chitkara University (128k).mp3" type="audio/mpeg">
+    </audio>
+
+    <h2>Event Video</h2>
+    <video width="300" controls>
+        <source src="C:\Users\dolly\Downloads\videoplayback.mp4" type="video/mp4">
+    </video>
+</section>
+
+<footer>
+    <p>&copy; 2026 Chitkara University</p>
+</footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
