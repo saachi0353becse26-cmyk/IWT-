@@ -1,0 +1,5 @@
+A college website has been developed using HTML5 and CSS3, but 
+some elements areincorrectly aligned, links are not working, and the 
+webpage contains HTMLandCSSerrors. Identify and correct the errors 
+using Browser Developer Tools and validatethecorrected HTML and CSS 
+code.

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #2b6cb0;
+            color: #ffffff;
+            text-align: center;
+            padding: 3vh 2vw;
+        }
+
+        .news-container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            padding: 2vw;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .news-card {
+            background-color: #ffffff;
+            padding: 20px;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            flex: 1;
+        }
+
+        .news-title {
+            font-size: 1.2rem;
+            color: #2b6cb0;
+            margin-top: 0;
+        }
+
+        .news-description {
+            font-size: 1rem;
+            color: #555555;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: #333333;
+            color: #ffffff;
+            text-align: center;
+            padding: 2vh;
+            margin-top: 20px;
+        }
+
+        @media (min-width: 600px) {
+            .news-container {
+                flex-direction: row;
+                flex-wrap: wrap;
+            }
+
+            .news-card {
+                flex-basis: 45%;
+            }
+
+            .news-title {
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .news-card {
+                flex-basis: 30%;
+            }
+
+            .news-title {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Global News Portal</h1>
+        <p>Your trusted source for daily updates</p>
+    </header>
+
+    <div class="news-container">
+        <div class="news-card">
+            <h2 class="news-title">Technology Trends 2026</h2>
+            <p class="news-description">Discover the latest advancements in artificial intelligence, cloud computing, and modern web frameworks shaping the industry.</p>
+        </div>
+
+        <div class="news-card">
+            <h2 class="news-title">Global Economy Update</h2>
+            <p class="news-description">Markets experience steady growth as digital currencies and tech stocks lead global financial trading sectors.</p>
+        </div>
+
+        <div class="news-card">
+            <h2 class="news-title">Science & Space Exploration</h2>
+            <p class="news-description">Astronomers prepare for major planetary flybys and advanced space telescope missions scheduled for upcoming years.</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Global News Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Profile - CSS Selectors Demonstration</title>
+    <style>
+        /* 1. Element Selector: Targets all <p> tags */
+        p {
+            color: #333333;
+            font-size: 16px;
+        }
+
+        /* 2. Class Selector: Targets any element with class="highlight" */
+        .highlight {
+            background-color: #e2e8f0;
+            padding: 5px;
+        }
+
+        /* 3. ID Selector: Targets the specific element with id="main-header" */
+        #main-header {
+            color: #2b6cb0;
+            text-align: center;
+        }
+
+        /* 4. Attribute Selector: Targets inputs with type="text" */
+        input[type="text"] {
+            border: 2px solid #319795;
+            padding: 5px;
+        }
+
+        /* 5. Combined / Descendant Selector: Targets <li> inside <ul> */
+        ul li {
+            list-style-type: square;
+            margin-bottom: 5px;
+        }
+
+        /* 6. Inheritance & Specificity Demonstration */
+        /* The body sets base font properties that are inherited by child elements */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7fafc;
+            margin: 20px;
+        }
+
+        /* More specific selector overrides inherited or general styles */
+        div p {
+            color: #2c7a7b;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ID Selector Example -->
+    <h1 id="main-header">Student Profile Page</h1>
+
+    <!-- Element Selector & Inheritance Example -->
+    <p>This paragraph demonstrates the base element selector and font property inheritance from the body tag.</p>
+
+    <!-- Class Selector Example -->
+    <div class="highlight">
+        <!-- Descendant/Combined Selector & Specificity Example -->
+        <p>This paragraph is styled using a combined descendant selector (div p) which overrides standard paragraph styling due to higher specificity.</p>
+    </div>
+
+    <h2>Student Details</h2>
+    <!-- Combined Selector Example for Lists -->
+    <ul>
+        <li>Name: Akshat Thakur</li>
+        <li>Program: Computer Science and Engineering</li>
+        <li>Cluster: i-Alpha (Section G13)</li>
+    </ul>
+
+    <h2>Update Profile</h2>
+    <!-- Attribute Selector Example -->
+    <form>
+        <label>New Skill: </label>
+        <input type="text" placeholder="Enter skill">
+    </form>
+
+</body>
+</html>

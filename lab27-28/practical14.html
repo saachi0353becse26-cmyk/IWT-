@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Food Menu Catalogue</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333333;
+        }
+
+        .menu-container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .menu-item {
+            background-color: #ffffff;
+            width: 250px;
+            padding: 20px;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .item-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #2b6cb0;
+            margin-top: 0;
+            margin-bottom: 10px;
+        }
+
+        .item-price {
+            font-size: 16px;
+            color: #319795;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .item-description {
+            font-size: 14px;
+            color: #666666;
+            margin-bottom: 15px;
+        }
+
+        .item-button {
+            padding: 10px;
+            background-color: #2b6cb0;
+            color: #ffffff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Our Food Menu</h1>
+
+    <div class="menu-container">
+        <div class="menu-item">
+            <div>
+                <h2 class="item-title">Margherita Pizza</h2>
+                <div class="item-price">₹349</div>
+                <p class="item-description">Classic cheese pizza with fresh tomatoes, mozzarella, and basil leaves.</p>
+            </div>
+            <button class="item-button">Order Now</button>
+        </div>
+
+        <div class="menu-item">
+            <div>
+                <h2 class="item-title">Veggie Burger</h2>
+                <div class="item-price">₹199</div>
+                <p class="item-description">Crispy vegetable patty with lettuce, tomatoes, and special house sauce.</p>
+            </div>
+            <button class="item-button">Order Now</button>
+        </div>
+
+        <div class="menu-item">
+            <div>
+                <h2 class="item-title">White Sauce Pasta</h2>
+                <div class="item-price">₹299</div>
+                <p class="item-description">Penne pasta tossed in a rich, creamy garlic and parmesan cheese sauce.</p>
+            </div>
+            <button class="item-button">Order Now</button>
+        </div>
+
+        <div class="menu-item">
+            <div>
+                <h2 class="item-title">Chocolate Brownie</h2>
+                <div class="item-price">₹149</div>
+                <p class="item-description">Warm, rich chocolate brownie served with a drizzle of chocolate syrup.</p>
+            </div>
+            <button class="item-button">Order Now</button>
+        </div>
+    </div>
+
+</body>
+</html>

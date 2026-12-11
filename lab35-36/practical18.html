@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Grid and Utility Classes Layout</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+    <!-- Header / Navbar using Utility Classes -->
+    <header class="bg-primary text-white text-center py-4 mb-4 shadow-sm">
+        <h1 class="display-5 fw-bold">Bootstrap Layout Demo</h1>
+        <p class="lead mb-0">Demonstrating Bootstrap Grid System and Utility Classes</p>
+    </header>
+
+    <!-- Main Container utilizing Grid System -->
+    <main class="container">
+        
+        <!-- Row 1: Equal Width Columns across breakpoints -->
+        <section class="row mb-4">
+            <div class="col-md-4 mb-3 mb-md-0">
+                <div class="p-4 bg-white border rounded shadow-sm h-100">
+                    <h2 class="h4 text-primary">Grid Column 1</h2>
+                    <p class="text-muted">This column spans 4 units on medium screens and above, utilizing responsive grid classes and spacing utilities.</p>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3 mb-md-0">
+                <div class="p-4 bg-white border rounded shadow-sm h-100">
+                    <h2 class="h4 text-primary">Grid Column 2</h2>
+                    <p class="text-muted">Bootstrap's flexbox-based grid automatically aligns and spaces these cards evenly across the row layout.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="p-4 bg-white border rounded shadow-sm h-100">
+                    <h2 class="h4 text-primary">Grid Column 3</h2>
+                    <p class="text-muted">Utility classes like `p-4`, `bg-white`, `border`, and `shadow-sm` handle padding, background, and borders effortlessly.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Row 2: Unequal Columns & Utility Alignment -->
+        <section class="row mb-5">
+            <div class="col-lg-8 mb-3 mb-lg-0">
+                <div class="p-4 bg-white border rounded shadow-sm">
+                    <h2 class="h4 text-secondary">Main Content Area</h2>
+                    <p>The Bootstrap grid system uses a series of containers, rows, and columns to layout and align content. It’s built with flexbox and is fully responsive.</p>
+                    <button class="btn btn-outline-primary mt-2">Explore Features</button>
+                </div>
+            </div>
+            <div class="col-lg-4">
+                <div class="p-4 bg-white border rounded shadow-sm">
+                    <h2 class="h4 text-secondary">Sidebar Widget</h2>
+                    <ul class="list-unstyled mb-0">
+                        <li class="py-1 border-bottom">Responsive Breakpoints</li>
+                        <li class="py-1 border-bottom">Utility Classes</li>
+                        <li class="py-1">Flexbox Alignment</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p class="mb-0">&copy; 2026 Bootstrap Layout Demo. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

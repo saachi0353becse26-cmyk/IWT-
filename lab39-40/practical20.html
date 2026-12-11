@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Website - Corrected & Validated</title>
+    <style>
+        /* Base Reset & Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        *, *:before, *:after {
+            box-sizing: inherit;
+        }
+
+        /* Header & Navigation */
+        header {
+            background-color: #2b6cb0;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #333333;
+            padding: 10px;
+        }
+
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #319795;
+            text-decoration: underline;
+        }
+
+        /* Main Layout */
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section {
+            background-color: #ffffff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 1px solid #dddddd;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #2b6cb0;
+            margin-top: 0;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333333;
+            color: #ffffff;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Chitkara University College Portal</h1>
+        <p>Debugging and Validating HTML5 & CSS3 Webpages</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#errors">Common Errors</a></li>
+            <li><a href="#tools">DevTools</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="overview">
+            <h2>Overview of Website Debugging</h2>
+            <p>When web elements are incorrectly aligned, links fail, or validation errors occur, Browser Developer Tools help inspect the DOM and CSS box model in real-time.</p>
+        </section>
+
+        <section id="errors">
+            <h2>Common HTML & CSS Errors Fixed</h2>
+            <ul>
+                <li><strong>Broken Links:</strong> Fixed unclosed anchor tags and incorrect <code>href</code> attribute values.</li>
+                <li><strong>Alignment Issues:</strong> Corrected CSS Flexbox alignment and missing container wrapping.</li>
+                <li><strong>Validation Errors:</strong> Resolved unclosed tags and added missing alt attributes for accessibility.</li>
+            </ul>
+        </section>
+
+        <section id="tools">
+            <h2>Using Browser Developer Tools</h2>
+            <p>Inspect layout flaws by right-clicking elements, checking the <strong>Elements</strong> panel for DOM structure, and reviewing the <strong>Console</strong> for syntax or network errors.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 College Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
